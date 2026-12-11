@@ -4,17 +4,21 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="WALKELAS — Wali Kelas Digital. Aplikasi administrasi kelas: data siswa, absensi, nilai, pengumuman, komunikasi orang tua.">
+  <meta name="theme-color" content="#C45D7A">
   <title>WALKELAS — Wali Kelas Digital</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body class="landing">
 
   <nav class="landing-nav">
-    <div class="brand"><span class="logo">🌸</span> WALKELAS</div>
-    <a href="login.html" class="btn btn-primary">Masuk ke Aplikasi</a>
+    <div class="inner">
+      <div class="brand"><span class="logo">🌸</span> WALKELAS</div>
+      <a href="login.html" class="btn btn-primary btn-sm">Masuk ke Aplikasi</a>
+    </div>
   </nav>
 
   <header class="landing-hero">
@@ -35,6 +39,53 @@
       <div class="stat"><b>100%</b><span>Data Tersimpan di Cloud</span></div>
     </div>
   </header>
+
+  <!-- Mockup tampilan aplikasi -->
+  <div class="app-mockup" aria-hidden="true">
+    <div class="frame">
+      <div class="browser">
+        <div class="mock-chrome">
+          <div class="dots"><i></i><i></i><i></i></div>
+          <div class="url">walkelas · dashboard-wali</div>
+        </div>
+        <div class="mock-body">
+          <div class="mock-side">
+            <div class="ms-item on">📊 Dashboard</div>
+            <div class="ms-item">🎓 Data Siswa</div>
+            <div class="ms-item">✅ Absensi</div>
+            <div class="ms-item">📝 Nilai</div>
+            <div class="ms-item">📢 Pengumuman</div>
+            <div class="ms-item sp"></div>
+            <div class="ms-item">⚙️ Profil</div>
+          </div>
+          <div class="mock-main">
+            <div class="mm-title">Selamat pagi, Bu Guru 👩‍🏫</div>
+            <div class="mm-grid">
+              <div class="mm-stat"><i></i><b>32</b><span>TOTAL SISWA</span></div>
+              <div class="mm-stat"><i></i><b>18</b><span>LAKI-LAKI</span></div>
+              <div class="mm-stat"><i></i><b>14</b><span>PEREMPUAN</span></div>
+              <div class="mm-stat"><i></i><b>96%</b><span>HADIR HARI INI</span></div>
+            </div>
+            <div class="mm-row">
+              <div class="mm-box">
+                <div class="mb-head">Grafik Kehadiran</div>
+                <div class="mock-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="mm-box">
+                <div class="mb-head">Agenda Terdekat</div>
+                <div class="mock-list">
+                  <div class="ml-item"><i></i><b></b><b></b></div>
+                  <div class="ml-item"><i></i><b></b><b></b></div>
+                  <div class="ml-item"><i></i><b></b><b></b></div>
+                  <div class="ml-item"><i></i><b></b><b></b></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <section class="landing-section" id="fitur">
     <h2>Fitur Utama</h2>
@@ -117,6 +168,16 @@
           <li>Lihat pengumuman & agenda kelas</li>
         </ul>
       </div>
+    </div>
+  </section>
+
+  <section class="landing-section" style="padding-top:10px">
+    <div class="role-card" style="max-width:640px;margin:0 auto;background:var(--grad-deep);color:#fff;border:none">
+      <h3 style="color:#fff">Siap mengelola kelas Anda?</h3>
+      <p style="color:rgba(255,255,255,.85);font-size:14px;margin:8px 0 18px">
+        Masuk sekarang dan rasakan betapa mudahnya administrasi kelas dengan WALKELAS.
+      </p>
+      <a href="login.html" class="btn" style="background:#fff;color:var(--deep-rose);box-shadow:0 10px 26px rgba(0,0,0,.25)">🚀 Masuk ke Aplikasi</a>
     </div>
   </section>
 

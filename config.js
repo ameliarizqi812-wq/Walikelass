@@ -12,8 +12,8 @@
    lewat browser (atau hosting di GitHub Pages).
    ============================================================ */
 
-const SUPABASE_URL = 'https://jmsmfjujnpbtoayfgtuu.supabase.co/rest/v1/';
-const SUPABASE_ANON_KEY = 'sb_publishable_LAZaWSNrwqE-sb4soTdZdA_HbPs3GNm';
+const SUPABASE_URL = 'PASTE_URL_SUPABASE_ANDA_DISINI';
+const SUPABASE_ANON_KEY = 'PASTE_ANON_KEY_ANDA_DISINI';
 
 /* Jangan ubah baris di bawah ini. */
 window.WALKELAS_CONFIG = { SUPABASE_URL, SUPABASE_ANON_KEY };
